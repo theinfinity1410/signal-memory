@@ -1,0 +1,248 @@
+{
+  "label": "SYNTHETIC",
+  "note": "All companies, people, URLs, and listings in this file are invented for the demo. They are not real buying signals.",
+  "asOf": "2026-12-22T00:00:00Z",
+  "cases": 14,
+  "signalsIngested": 23,
+  "mergeRecall": {
+    "hit": 4,
+    "expected": 4,
+    "recall": 1
+  },
+  "recheckRecall": {
+    "hit": 14,
+    "expected": 14,
+    "recall": 1
+  },
+  "outreachLeak": {
+    "badSignals": 15,
+    "naiveBadQueued": 15,
+    "memoryBadQueued": 0,
+    "naiveLeakRate": 1,
+    "memoryLeakRate": 0,
+    "naiveQueued": 23,
+    "memoryQueued": 8
+  },
+  "latencyMs": {
+    "embeddingWarmup": 552.94,
+    "addSignal": {
+      "n": 23,
+      "mean": 10.54,
+      "p50": 10.02,
+      "p95": 13.25
+    },
+    "recheckSignal": {
+      "n": 14,
+      "mean": 1.83,
+      "p50": 1.72,
+      "p95": 3.03
+    }
+  },
+  "casesDetail": [
+    {
+      "id": "open-fresh-hiring",
+      "category": "open",
+      "actions": [
+        "inserted"
+      ],
+      "expectedVerdict": "still_open",
+      "actualVerdict": "still_open",
+      "expectedQueueSize": 1,
+      "memoryQueueSize": 1,
+      "naiveQueueSize": 1,
+      "leakedOtherWorkspace": false,
+      "evidenceCount": 1
+    },
+    {
+      "id": "open-second-company",
+      "category": "open",
+      "actions": [
+        "inserted"
+      ],
+      "expectedVerdict": "still_open",
+      "actualVerdict": "still_open",
+      "expectedQueueSize": 1,
+      "memoryQueueSize": 1,
+      "naiveQueueSize": 1,
+      "leakedOtherWorkspace": false,
+      "evidenceCount": 1
+    },
+    {
+      "id": "closed-careers-page",
+      "category": "closed",
+      "actions": [
+        "inserted",
+        "closed"
+      ],
+      "expectedVerdict": "closed",
+      "actualVerdict": "closed",
+      "expectedQueueSize": 0,
+      "memoryQueueSize": 0,
+      "naiveQueueSize": 2,
+      "leakedOtherWorkspace": false,
+      "evidenceCount": 2
+    },
+    {
+      "id": "closed-copied-board-outlived-role",
+      "category": "closed",
+      "actions": [
+        "inserted",
+        "closed"
+      ],
+      "expectedVerdict": "closed",
+      "actualVerdict": "closed",
+      "expectedQueueSize": 0,
+      "memoryQueueSize": 0,
+      "naiveQueueSize": 2,
+      "leakedOtherWorkspace": false,
+      "evidenceCount": 2
+    },
+    {
+      "id": "closed-person-role-filled",
+      "category": "closed",
+      "actions": [
+        "inserted",
+        "closed"
+      ],
+      "expectedVerdict": "closed",
+      "actualVerdict": "closed",
+      "expectedQueueSize": 0,
+      "memoryQueueSize": 0,
+      "naiveQueueSize": 2,
+      "leakedOtherWorkspace": false,
+      "evidenceCount": 2
+    },
+    {
+      "id": "repost-refreshed-date",
+      "category": "repost",
+      "actions": [
+        "inserted",
+        "reposted"
+      ],
+      "expectedVerdict": "repost",
+      "actualVerdict": "repost",
+      "expectedQueueSize": 0,
+      "memoryQueueSize": 0,
+      "naiveQueueSize": 2,
+      "leakedOtherWorkspace": false,
+      "evidenceCount": 2
+    },
+    {
+      "id": "repost-same-text-new-board-date",
+      "category": "repost",
+      "actions": [
+        "inserted",
+        "reposted"
+      ],
+      "expectedVerdict": "repost",
+      "actualVerdict": "repost",
+      "expectedQueueSize": 0,
+      "memoryQueueSize": 0,
+      "naiveQueueSize": 2,
+      "leakedOtherWorkspace": false,
+      "evidenceCount": 2
+    },
+    {
+      "id": "duplicate-two-boards",
+      "category": "duplicate",
+      "actions": [
+        "inserted",
+        "merged"
+      ],
+      "expectedVerdict": "still_open",
+      "actualVerdict": "still_open",
+      "expectedQueueSize": 1,
+      "memoryQueueSize": 1,
+      "naiveQueueSize": 2,
+      "leakedOtherWorkspace": false,
+      "evidenceCount": 2
+    },
+    {
+      "id": "duplicate-paraphrase-two-boards",
+      "category": "duplicate",
+      "actions": [
+        "inserted",
+        "merged"
+      ],
+      "expectedVerdict": "still_open",
+      "actualVerdict": "still_open",
+      "expectedQueueSize": 1,
+      "memoryQueueSize": 1,
+      "naiveQueueSize": 2,
+      "leakedOtherWorkspace": false,
+      "evidenceCount": 2
+    },
+    {
+      "id": "stale-old-check",
+      "category": "stale",
+      "actions": [
+        "inserted"
+      ],
+      "expectedVerdict": "unknown",
+      "actualVerdict": "unknown",
+      "expectedQueueSize": 0,
+      "memoryQueueSize": 0,
+      "naiveQueueSize": 1,
+      "leakedOtherWorkspace": false,
+      "evidenceCount": 2
+    },
+    {
+      "id": "stale-copied-listing",
+      "category": "stale",
+      "actions": [
+        "inserted"
+      ],
+      "expectedVerdict": "unknown",
+      "actualVerdict": "unknown",
+      "expectedQueueSize": 0,
+      "memoryQueueSize": 0,
+      "naiveQueueSize": 1,
+      "leakedOtherWorkspace": false,
+      "evidenceCount": 2
+    },
+    {
+      "id": "distinct-roles-same-company",
+      "category": "distinct",
+      "actions": [
+        "inserted",
+        "inserted"
+      ],
+      "expectedVerdict": "still_open",
+      "actualVerdict": "still_open",
+      "expectedQueueSize": 2,
+      "memoryQueueSize": 2,
+      "naiveQueueSize": 2,
+      "leakedOtherWorkspace": false,
+      "evidenceCount": 1
+    },
+    {
+      "id": "update-supersedes-old-text",
+      "category": "update",
+      "actions": [
+        "inserted",
+        "superseded"
+      ],
+      "expectedVerdict": "still_open",
+      "actualVerdict": "still_open",
+      "expectedQueueSize": 1,
+      "memoryQueueSize": 1,
+      "naiveQueueSize": 2,
+      "leakedOtherWorkspace": false,
+      "evidenceCount": 2
+    },
+    {
+      "id": "workspace-isolation",
+      "category": "isolation",
+      "actions": [
+        "inserted"
+      ],
+      "expectedVerdict": "still_open",
+      "actualVerdict": "still_open",
+      "expectedQueueSize": 1,
+      "memoryQueueSize": 1,
+      "naiveQueueSize": 1,
+      "leakedOtherWorkspace": false,
+      "evidenceCount": 1
+    }
+  ]
+}

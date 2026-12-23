@@ -1,0 +1,33 @@
+{
+  "name": "signal-memory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo signal memory layer for stale, reposted, and duplicate buying signals",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "db:up": "docker compose up -d --wait",
+    "db:down": "docker compose down",
+    "migrate": "tsx src/migrate.ts",
+    "setup": "npm run db:up && npm run migrate",
+    "seed": "tsx src/seed.ts",
+    "mcp": "tsx src/mcp.ts",
+    "eval": "tsx src/eval.ts",
+    "test": "tsx --test --test-concurrency=1 tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "@xenova/transformers": "^2.17.2",
+    "pg": "^8.16.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.1",
+    "@types/pg": "^8.15.6",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

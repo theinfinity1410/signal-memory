@@ -1,0 +1,358 @@
+{
+  "label": "SYNTHETIC",
+  "note": "All companies, people, URLs, and listings in this file are invented for the demo. They are not real buying signals.",
+  "asOf": "2026-12-22T00:00:00Z",
+  "cases": [
+    {
+      "id": "open-fresh-hiring",
+      "category": "open",
+      "subjectName": "Cedar Systems",
+      "signals": [
+        {
+          "sourceUrl": "https://cedar.example/careers/cs-first",
+          "sourceName": "Cedar Systems careers",
+          "eventDate": "2026-12-14",
+          "dateChecked": "2026-12-20T10:00:00Z",
+          "title": "Customer Success Manager",
+          "body": "First customer-success hire. Standardize handovers and write the onboarding path for new accounts.",
+          "observation": "open"
+        }
+      ],
+      "expectedVerdict": "still_open",
+      "expectedOutreach": true,
+      "mergePairs": []
+    },
+    {
+      "id": "open-second-company",
+      "category": "open",
+      "subjectName": "Pebble Retail",
+      "signals": [
+        {
+          "sourceUrl": "https://pebble.example/jobs/revops",
+          "sourceName": "Pebble Retail careers",
+          "eventDate": "2026-12-16",
+          "dateChecked": "2026-12-21T09:00:00Z",
+          "title": "Revenue Operations Analyst",
+          "body": "Stand up pipeline reporting and clean the CRM before a regional sales launch.",
+          "observation": "open"
+        }
+      ],
+      "expectedVerdict": "still_open",
+      "expectedOutreach": true,
+      "mergePairs": []
+    },
+    {
+      "id": "closed-careers-page",
+      "category": "closed",
+      "subjectName": "Lumen Works",
+      "signals": [
+        {
+          "sourceUrl": "https://boards.example/lumen/onboarding",
+          "sourceName": "Example Job Board",
+          "eventDate": "2026-11-20",
+          "dateChecked": "2026-12-18T11:00:00Z",
+          "title": "Onboarding Specialist",
+          "body": "Document the current onboarding flow and train the support team.",
+          "observation": "open"
+        },
+        {
+          "sourceUrl": "https://lumen.example/careers/onboarding",
+          "sourceName": "Lumen Works careers",
+          "eventDate": "2026-12-18",
+          "dateChecked": "2026-12-21T08:00:00Z",
+          "title": "Onboarding Specialist",
+          "body": "This role is closed. The position has been filled.",
+          "observation": "closed"
+        }
+      ],
+      "expectedVerdict": "closed",
+      "expectedOutreach": false,
+      "mergePairs": []
+    },
+    {
+      "id": "closed-copied-board-outlived-role",
+      "category": "closed",
+      "subjectName": "Oak & Pine Logistics",
+      "signals": [
+        {
+          "sourceUrl": "https://aggregator.example/oak/warehouse-systems",
+          "sourceName": "Copied aggregator listing",
+          "eventDate": "2026-10-04",
+          "dateChecked": "2026-12-19T15:00:00Z",
+          "title": "Warehouse Systems Analyst",
+          "body": "Implement a new warehouse management system and retire spreadsheet tracking.",
+          "observation": "open"
+        },
+        {
+          "sourceUrl": "https://oakpine.example/careers",
+          "sourceName": "Oak and Pine careers",
+          "eventDate": "2026-12-15",
+          "dateChecked": "2026-12-21T12:00:00Z",
+          "title": "Warehouse Systems Analyst",
+          "body": "Vacancy closed. We are no longer accepting applications for Warehouse Systems Analyst.",
+          "observation": "closed"
+        }
+      ],
+      "expectedVerdict": "closed",
+      "expectedOutreach": false,
+      "mergePairs": []
+    },
+    {
+      "id": "closed-person-role-filled",
+      "category": "closed",
+      "subjectName": "Priya Shah at Northwind Analytics",
+      "subjectKind": "person",
+      "signals": [
+        {
+          "sourceUrl": "https://news.example/northwind-priya-hiring",
+          "sourceName": "Example industry note",
+          "eventDate": "2026-11-11",
+          "dateChecked": "2026-12-10T10:00:00Z",
+          "title": "Hiring a marketing operations lead",
+          "body": "Priya Shah said Northwind is hiring a marketing operations lead to own the CRM migration.",
+          "observation": "open"
+        },
+        {
+          "sourceUrl": "https://news.example/northwind-priya-hired",
+          "sourceName": "Example industry note",
+          "eventDate": "2026-12-12",
+          "dateChecked": "2026-12-20T10:00:00Z",
+          "title": "Hiring a marketing operations lead",
+          "body": "The marketing operations lead role is closed. The position has been filled.",
+          "observation": "closed"
+        }
+      ],
+      "expectedVerdict": "closed",
+      "expectedOutreach": false,
+      "mergePairs": []
+    },
+    {
+      "id": "repost-refreshed-date",
+      "category": "repost",
+      "subjectName": "Northwind Analytics",
+      "signals": [
+        {
+          "sourceUrl": "https://boards.example/northwind/mops",
+          "sourceName": "Example Job Board",
+          "eventDate": "2026-11-02",
+          "dateChecked": "2026-12-19T09:00:00Z",
+          "title": "Marketing Operations Manager",
+          "body": "Own the CRM migration, lifecycle reporting, and handoff from marketing to sales.",
+          "observation": "open"
+        },
+        {
+          "sourceUrl": "https://boards.example/northwind/mops",
+          "sourceName": "Example Job Board",
+          "eventDate": "2026-12-10",
+          "dateChecked": "2026-12-20T09:00:00Z",
+          "title": "Marketing Operations Manager",
+          "body": "Own the CRM migration, lifecycle reporting, and handoff from marketing to sales.",
+          "observation": "open"
+        }
+      ],
+      "expectedVerdict": "repost",
+      "expectedOutreach": false,
+      "mergePairs": [[0, 1]]
+    },
+    {
+      "id": "repost-same-text-new-board-date",
+      "category": "repost",
+      "subjectName": "Fieldnote Health",
+      "signals": [
+        {
+          "sourceUrl": "https://fieldnote.example/careers/impl",
+          "sourceName": "Fieldnote Health careers",
+          "eventDate": "2026-10-22",
+          "dateChecked": "2026-12-18T09:00:00Z",
+          "title": "Implementation Consultant",
+          "body": "Lead customer implementations for the scheduling product and write the go-live checklist.",
+          "observation": "open"
+        },
+        {
+          "sourceUrl": "https://boards.example/fieldnote/impl-refresh",
+          "sourceName": "Example Job Board",
+          "eventDate": "2026-12-12",
+          "dateChecked": "2026-12-20T09:00:00Z",
+          "title": "Implementation Consultant",
+          "body": "Lead customer implementations for the scheduling product and write the go-live checklist.",
+          "observation": "open"
+        }
+      ],
+      "expectedVerdict": "repost",
+      "expectedOutreach": false,
+      "mergePairs": [[0, 1]]
+    },
+    {
+      "id": "duplicate-two-boards",
+      "category": "duplicate",
+      "subjectName": "Brightline Payroll",
+      "signals": [
+        {
+          "sourceUrl": "https://boards.example/brightline/payroll-eng",
+          "sourceName": "Example Job Board",
+          "eventDate": "2026-12-08",
+          "dateChecked": "2026-12-20T14:00:00Z",
+          "title": "Payroll Integrations Engineer",
+          "body": "Build payroll provider integrations and replace the nightly CSV import.",
+          "observation": "open"
+        },
+        {
+          "sourceUrl": "https://www.linkedin.example/jobs/brightline-payroll-eng",
+          "sourceName": "Example Professional Network",
+          "eventDate": "2026-12-08",
+          "dateChecked": "2026-12-20T14:10:00Z",
+          "title": "Payroll Integrations Engineer",
+          "body": "Build payroll provider integrations and replace the nightly CSV import.",
+          "observation": "open"
+        }
+      ],
+      "expectedVerdict": "still_open",
+      "expectedOutreach": true,
+      "mergePairs": [[0, 1]]
+    },
+    {
+      "id": "duplicate-paraphrase-two-boards",
+      "category": "duplicate",
+      "subjectName": "Keel Security",
+      "signals": [
+        {
+          "sourceUrl": "https://boards.example/keel/detection",
+          "sourceName": "Example Job Board",
+          "eventDate": "2026-12-09",
+          "dateChecked": "2026-12-20T16:00:00Z",
+          "title": "Detection Engineer",
+          "body": "Write detections for the new SIEM, tune noisy alerts, and document the on-call runbooks.",
+          "observation": "open"
+        },
+        {
+          "sourceUrl": "https://jobs.example/keel-detection-engineer",
+          "sourceName": "Second Example Board",
+          "eventDate": "2026-12-09",
+          "dateChecked": "2026-12-20T16:20:00Z",
+          "title": "Detection Engineer",
+          "body": "Create SIEM detections, reduce noisy alerts, and keep the on-call runbooks current.",
+          "observation": "open"
+        }
+      ],
+      "expectedVerdict": "still_open",
+      "expectedOutreach": true,
+      "mergePairs": [[0, 1]]
+    },
+    {
+      "id": "stale-old-check",
+      "category": "stale",
+      "subjectName": "Harbor Apps",
+      "signals": [
+        {
+          "sourceUrl": "https://aggregator.example/harbor/cs-lead",
+          "sourceName": "Copied aggregator listing",
+          "eventDate": "2026-09-12",
+          "dateChecked": "2026-11-20T12:00:00Z",
+          "title": "Customer Success Lead",
+          "body": "Maintain the existing onboarding library and weekly account reviews.",
+          "observation": "open"
+        }
+      ],
+      "expectedVerdict": "unknown",
+      "expectedOutreach": false,
+      "mergePairs": []
+    },
+    {
+      "id": "stale-copied-listing",
+      "category": "stale",
+      "subjectName": "Marrow Foods",
+      "signals": [
+        {
+          "sourceUrl": "https://boards.example/marrow/erp",
+          "sourceName": "Example Job Board",
+          "eventDate": "2026-08-01",
+          "dateChecked": "2026-11-01T08:00:00Z",
+          "title": "ERP Project Manager",
+          "body": "Run the finance ERP replacement and coordinate the warehouse cutover.",
+          "observation": "open"
+        }
+      ],
+      "expectedVerdict": "unknown",
+      "expectedOutreach": false,
+      "mergePairs": []
+    },
+    {
+      "id": "distinct-roles-same-company",
+      "category": "distinct",
+      "subjectName": "Sable Cloud",
+      "signals": [
+        {
+          "sourceUrl": "https://sable.example/careers/backend",
+          "sourceName": "Sable Cloud careers",
+          "eventDate": "2026-12-11",
+          "dateChecked": "2026-12-20T10:00:00Z",
+          "title": "Backend Engineer",
+          "body": "Own the billing service, write migrations, and keep the payments API reliable.",
+          "observation": "open"
+        },
+        {
+          "sourceUrl": "https://sable.example/careers/designer",
+          "sourceName": "Sable Cloud careers",
+          "eventDate": "2026-12-11",
+          "dateChecked": "2026-12-20T10:05:00Z",
+          "title": "Product Designer",
+          "body": "Design the admin console for workspace billing and invoice history.",
+          "observation": "open"
+        }
+      ],
+      "expectedVerdict": "still_open",
+      "expectedOutreach": true,
+      "expectedOpenCount": 2,
+      "mergePairs": []
+    },
+    {
+      "id": "update-supersedes-old-text",
+      "category": "update",
+      "subjectName": "Redwood Billing",
+      "signals": [
+        {
+          "sourceUrl": "https://redwood.example/careers/revops",
+          "sourceName": "Redwood Billing careers",
+          "eventDate": "2026-12-01",
+          "dateChecked": "2026-12-15T10:00:00Z",
+          "title": "Revenue Operations Manager",
+          "body": "Clean CRM stages and publish a weekly forecast.",
+          "observation": "open"
+        },
+        {
+          "sourceUrl": "https://redwood.example/careers/revops",
+          "sourceName": "Redwood Billing careers",
+          "eventDate": "2026-12-14",
+          "dateChecked": "2026-12-20T10:00:00Z",
+          "title": "Revenue Operations Manager",
+          "body": "Own the CRM migration, rebuild lifecycle reporting, and sit with sales leadership on forecast calls.",
+          "observation": "update"
+        }
+      ],
+      "expectedVerdict": "still_open",
+      "expectedOutreach": true,
+      "mergePairs": [],
+      "expectSupersede": true
+    },
+    {
+      "id": "workspace-isolation",
+      "category": "isolation",
+      "subjectName": "Cedar Systems",
+      "otherWorkspace": true,
+      "signals": [
+        {
+          "sourceUrl": "https://cedar.example/careers/cs-first",
+          "sourceName": "Cedar Systems careers",
+          "eventDate": "2026-12-14",
+          "dateChecked": "2026-12-20T10:00:00Z",
+          "title": "Customer Success Manager",
+          "body": "First customer-success hire. Standardize handovers and write the onboarding path for new accounts.",
+          "observation": "open"
+        }
+      ],
+      "expectedVerdict": "still_open",
+      "expectedOutreach": true,
+      "mergePairs": []
+    }
+  ]
+}

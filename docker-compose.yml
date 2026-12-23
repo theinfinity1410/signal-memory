@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: signal-memory-postgres
+    environment:
+      POSTGRES_USER: signal
+      POSTGRES_PASSWORD: signal
+      POSTGRES_DB: signal_memory
+    ports:
+      - "54329:5432"
+    volumes:
+      - signal_memory_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U signal -d signal_memory"]
+      interval: 2s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  signal_memory_pg:
